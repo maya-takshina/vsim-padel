@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VSIM PADEL Academy | Padel Ukrainian Community</title>
+  <meta
+    name="description"
+    content="VSIM PADEL Academy & Padel Ukrainian Community — premium training, camps, events and coach certification in Vienna and across Europe."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-row">
+      <a href="#top" class="brand">
+        <span class="brand-mark">VSIM</span>
+        <span class="brand-copy">
+          <strong>PADEL Academy</strong>
+          <small>Padel Ukrainian Community</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="navMenu">
+        <a href="#academy" data-i18n="nav_academy">Academy</a>
+        <a href="#camps" data-i18n="nav_camps">Camps</a>
+        <a href="#certification" data-i18n="nav_certification">Certification</a>
+        <a href="#community" data-i18n="nav_community">Community</a>
+        <a href="#events" data-i18n="nav_events">Events</a>
+        <a href="#team" data-i18n="nav_team">Team</a>
+        <a href="#contact" class="nav-cta" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="ua">UA</button>
+          <button class="lang-btn" data-lang="ru">RU</button>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <video class="hero-video" autoplay muted loop playsinline poster="images/padel-hero-cover.jpg">
+        <source src="videos/padel-hero.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <div class="hero-topline" data-i18n="hero_kicker">Premium padel academy in Vienna and Europe</div>
+        <h1 data-i18n="hero_title">Become the best together</h1>
+        <p class="hero-text" data-i18n="hero_text">
+          Elite training, camps, certification and a powerful Ukrainian padel community built around performance, culture and real connection.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#academy" class="btn btn-light" data-i18n="hero_cta_1">Join Academy</a>
+          <a href="#training-form" class="btn btn-outline" data-i18n="hero_cta_2">Book Training</a>
+          <a href="#camps" class="btn btn-outline" data-i18n="hero_cta_3">Join Camp</a>
+          <a href="#certification" class="btn btn-outline" data-i18n="hero_cta_4">Become a Coach</a>
+        </div>
+
+        <div class="hero-facts">
+          <div class="fact-card">
+            <span>250+</span>
+            <small data-i18n="fact_players">players in our ecosystem</small>
+          </div>
+          <div class="fact-card">
+            <span>18</span>
+            <small data-i18n="fact_events">camps and events delivered</small>
+          </div>
+          <div class="fact-card">
+            <span>7</span>
+            <small data-i18n="fact_countries">cities and countries connected</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div>
+          <span class="eyebrow" data-i18n="trust_label">Why athletes trust VSIM</span>
+          <h2 data-i18n="trust_title">Built on performance, discipline and community</h2>
+        </div>
+        <div class="trust-points">
+          <article>
+            <strong data-i18n="trust_1_title">National-level experience</strong>
+            <p data-i18n="trust_1_text">Ukrainian padel representation, tournament expertise and strong coaching methodology.</p>
+          </article>
+          <article>
+            <strong data-i18n="trust_2_title">Premium player journey</strong>
+            <p data-i18n="trust_2_text">From first lesson to high-level competition, every offer is designed to convert and retain.</p>
+          </article>
+          <article>
+            <strong data-i18n="trust_3_title">European growth vision</strong>
+            <p data-i18n="trust_3_text">Vienna as a base, Europe as a market, and a scalable academy + certification model.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="academy">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="academy_label">Academy</span>
+          <h2 data-i18n="academy_title">Training formats designed for real growth</h2>
+          <p data-i18n="academy_text">
+            Premium programs for adults, kids and ambitious players who want structure, progression and high-level coaching.
+          </p>
+        </div>
+
+        <div class="card-grid four">
+          <article class="glass-card">
+            <h3 data-i18n="academy_card_1_title">Private Training</h3>
+            <p data-i18n="academy_card_1_text">Personalized 1:1 sessions focused on technique, tactics and match intelligence.</p>
+          </article>
+          <article class="glass-card">
+            <h3 data-i18n="academy_card_2_title">Group Sessions</h3>
+            <p data-i18n="academy_card_2_text">Dynamic training blocks for adults who want progression and strong on-court chemistry.</p>
+          </article>
+          <article class="glass-card">
+            <h3 data-i18n="academy_card_3_title">Kids School</h3>
+            <p data-i18n="academy_card_3_text">Modern youth padel built on fundamentals, athletic development and confidence.</p>
+          </article>
+          <article class="glass-card">
+            <h3 data-i18n="academy_card_4_title">Intensives</h3>
+            <p data-i18n="academy_card_4_text">Short, high-impact programs for players who want a visible leap in level.</p>
+          </article>
+        </div>
+
+        <div class="split-block">
+          <div class="split-copy">
+            <h3 data-i18n="levels_title">Levels for every stage</h3>
+            <p data-i18n="levels_text">
+              Beginner, Intermediate, Advanced and Performance. We adapt the training journey to your current level and target result.
+            </p>
+            <a href="#training-form" class="btn btn-light" data-i18n="levels_cta">Book Training</a>
+          </div>
+          <div class="split-image">
+            <img src="images/padel-training.jpg" alt="Padel training session" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="camps">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="camp_label">Padel Camps</span>
+          <h2 data-i18n="camp_title">Signature camps that combine intensity and atmosphere</h2>
+          <p data-i18n="camp_text">
+            Travel-ready camp pages with dates, program, gallery, pricing and a direct registration flow.
+          </p>
+        </div>
+
+        <div class="camp-layout">
+          <article class="feature-camp">
+            <div class="feature-media">
+              <img src="images/padel-camp-main.jpg" alt="Padel camp in Europe" />
+            </div>
+            <div class="feature-copy">
+              <div class="tag" data-i18n="camp_active">Active Camp</div>
+              <h3>Vienna Performance Camp</h3>
+              <ul class="camp-meta">
+                <li data-i18n="camp_meta_1">Dates: 12-15 June</li>
+                <li data-i18n="camp_meta_2">Location: Vienna, Austria</li>
+                <li data-i18n="camp_meta_3">Format: Training + matches + community dinner</li>
+                <li data-i18n="camp_meta_4">Includes: Coaching, court time, content, networking</li>
+              </ul>
+              <a href="#camp-form" class="btn btn-dark" data-i18n="camp_cta">Join Camp</a>
+            </div>
+          </article>
+
+          <div class="mini-camps">
+            <article class="mini-card">
+              <span class="mini-label" data-i18n="camp_past">Past Camp</span>
+              <h4>Barcelona Elite Weekend</h4>
+              <p data-i18n="camp_past_text_1">High-level training and match play with a premium social program.</p>
+            </article>
+            <article class="mini-card">
+              <span class="mini-label" data-i18n="camp_past">Past Camp</span>
+              <h4>Summer Padel Escape</h4>
+              <p data-i18n="camp_past_text_2">Community-led camp built around energy, travel and visible player progress.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section accent-section" id="certification">
+      <div class="container certification-grid">
+        <div class="section-head left">
+          <span class="eyebrow" data-i18n="cert_label">Coach Certification</span>
+          <h2 data-i18n="cert_title">One of the strongest growth engines for the brand</h2>
+          <p data-i18n="cert_text">
+            A scalable certification system for future coaches, clubs and partners who want a serious pathway into padel.
+          </p>
+        </div>
+
+        <div class="program-card">
+          <div class="program-levels">
+            <span>Beginner</span>
+            <span>Advanced</span>
+            <span>Pro</span>
+          </div>
+          <ul>
+            <li data-i18n="cert_list_1">Online, offline or hybrid format</li>
+            <li data-i18n="cert_list_2">Methodology, technique, lesson structure, player psychology</li>
+            <li data-i18n="cert_list_3">Certificate and career path opportunities</li>
+            <li data-i18n="cert_list_4">Potential to work with VSIM Academy</li>
+          </ul>
+          <a href="#coach-form" class="btn btn-light" data-i18n="cert_cta">Apply for Certification</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="community">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="community_label">Community</span>
+          <h2 data-i18n="community_title">A Ukrainian padel network with real momentum</h2>
+          <p data-i18n="community_text">
+            More than a chat. It is a living ecosystem of games, tournaments, meetups, support and strong people around the sport.
+          </p>
+        </div>
+
+        <div class="community-grid">
+          <div class="community-gallery">
+            <img src="images/padel-community-1.jpg" alt="Padel community match" />
+            <img src="images/padel-community-2.jpg" alt="Padel players together" />
+            <img src="images/padel-community-3.jpg" alt="Padel event atmosphere" />
+          </div>
+
+          <div class="community-panel">
+            <h3 data-i18n="community_panel_title">What happens inside</h3>
+            <ul>
+              <li data-i18n="community_item_1">Regular games and social sessions</li>
+              <li data-i18n="community_item_2">Private tournament announcements</li>
+              <li data-i18n="community_item_3">Meetups, networking and support for newcomers</li>
+              <li data-i18n="community_item_4">Direct connection to Telegram and Instagram</li>
+            </ul>
+            <div class="hero-actions left">
+              <a href="#" class="btn btn-dark" data-i18n="community_cta_1">Join Telegram</a>
+              <a href="#" class="btn btn-outline-dark" data-i18n="community_cta_2">Instagram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="events">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="events_label">Events & Tournaments</span>
+          <h2 data-i18n="events_title">Competition, content and community in one ecosystem</h2>
+          <p data-i18n="events_text">
+            Upcoming tournaments, premium event pages and archive-ready results blocks for trust and social proof.
+          </p>
+        </div>
+
+        <div class="event-grid">
+          <article class="event-card">
+            <span class="date-badge">24.06</span>
+            <h3>VSIM Open Vienna</h3>
+            <p data-i18n="event_1_text">Registration, live schedule, partner mentions, winners and aftermovie content.</p>
+            <a href="#event-form" class="text-link" data-i18n="event_cta">Register for Event</a>
+          </article>
+          <article class="event-card">
+            <span class="date-badge">06.07</span>
+            <h3>Padel Community Cup</h3>
+            <p data-i18n="event_2_text">High-energy tournament format designed for both competitive and social players.</p>
+            <a href="#event-form" class="text-link" data-i18n="event_cta">Register for Event</a>
+          </article>
+          <article class="event-card">
+            <span class="date-badge">18.07</span>
+            <h3>Summer Night Matches</h3>
+            <p data-i18n="event_3_text">Evening event series with premium atmosphere, networking and strong visuals.</p>
+            <a href="#event-form" class="text-link" data-i18n="event_cta">Register for Event</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="team">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="team_label">Team</span>
+          <h2 data-i18n="team_title">Built around coaching authority and personal brand</h2>
+          <p data-i18n="team_text">
+            A dedicated section for coach profiles, achievements and visual trust, with special focus on Bohdan Levchuk.
+          </p>
+        </div>
+
+        <div class="team-grid">
+          <article class="coach-card coach-main">
+            <img src="images/bohdan-levchuk.jpg" alt="Bohdan Levchuk" />
+            <div>
+              <span class="tag" data-i18n="team_founder">Founder & Head Coach</span>
+              <h3>Bohdan Levchuk</h3>
+              <p data-i18n="team_founder_text">
+                Personal brand focus, academy leadership, player development, camps and certification strategy.
+              </p>
+            </div>
+          </article>
+
+          <article class="coach-card">
+            <img src="images/coach-2.jpg" alt="Coach profile" />
+            <div>
+              <h3 data-i18n="team_coach_1">Performance Coach</h3>
+              <p data-i18n="team_coach_1_text">Technique, tactical systems and competitive match preparation.</p>
+            </div>
+          </article>
+
+          <article class="coach-card">
+            <img src="images/coach-3.jpg" alt="Coach profile" />
+            <div>
+              <h3 data-i18n="team_coach_2">Youth Coach</h3>
+              <p data-i18n="team_coach_2_text">Structured development for kids and teenage players.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section accent-section" id="expansion">
+      <div class="container expansion-grid">
+        <div>
+          <span class="eyebrow" data-i18n="expansion_label">Expansion</span>
+          <h2 data-i18n="expansion_title">Vienna, Europe, Ukraine and future club partnerships</h2>
+        </div>
+        <div>
+          <p data-i18n="expansion_text">
+            Position the brand as a scalable platform: academy, community, certification and partner opportunities for new markets.
+          </p>
+          <div class="hero-actions left">
+            <a href="#partner-form" class="btn btn-light" data-i18n="expansion_cta_1">Become a Partner</a>
+            <a href="#partner-form" class="btn btn-outline" data-i18n="expansion_cta_2">Open a Club with Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section forms-section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="contact_label">Contact & Lead Capture</span>
+          <h2 data-i18n="contact_title">Built to convert traffic into applications</h2>
+          <p data-i18n="contact_text">
+            Separate forms for trainings, camps, coach certification and partnerships. You can later connect them to CRM, Google Sheets, Telegram bot or email.
+          </p>
+        </div>
+
+        <div class="forms-grid">
+          <form class="contact-form" id="training-form">
+            <h3 data-i18n="form_training_title">Book Training</h3>
+            <input type="text" placeholder="Your name" data-i18n-placeholder="form_name" />
+            <input type="tel" placeholder="Phone / WhatsApp" data-i18n-placeholder="form_phone" />
+            <input type="email" placeholder="Email" data-i18n-placeholder="form_email" />
+            <select>
+              <option data-i18n="form_level">Player level</option>
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+            </select>
+            <button type="submit" class="btn btn-dark full" data-i18n="form_submit">Send Application</button>
+          </form>
+
+          <form class="contact-form" id="camp-form">
+            <h3 data-i18n="form_camp_title">Join Camp</h3>
+            <input type="text" placeholder="Your name" data-i18n-placeholder="form_name" />
+            <input type="tel" placeholder="Phone / WhatsApp" data-i18n-placeholder="form_phone" />
+            <input type="email" placeholder="Email" data-i18n-placeholder="form_email" />
+            <textarea placeholder="Which camp are you interested in?" data-i18n-placeholder="form_camp_interest"></textarea>
+            <button type="submit" class="btn btn-dark full" data-i18n="form_submit">Send Application</button>
+          </form>
+
+          <form class="contact-form" id="coach-form">
+            <h3 data-i18n="form_coach_title">Become a Coach</h3>
+            <input type="text" placeholder="Your name" data-i18n-placeholder="form_name" />
+            <input type="tel" placeholder="Phone / WhatsApp" data-i18n-placeholder="form_phone" />
+            <input type="email" placeholder="Email" data-i18n-placeholder="form_email" />
+            <textarea placeholder="Tell us about your background" data-i18n-placeholder="form_background"></textarea>
+            <button type="submit" class="btn btn-dark full" data-i18n="form_submit">Send Application</button>
+          </form>
+
+          <form class="contact-form" id="partner-form">
+            <h3 data-i18n="form_partner_title">Partnership</h3>
+            <input type="text" placeholder="Company / Name" data-i18n-placeholder="form_company" />
+            <input type="tel" placeholder="Phone / WhatsApp" data-i18n-placeholder="form_phone" />
+            <input type="email" placeholder="Email" data-i18n-placeholder="form_email" />
+            <textarea placeholder="Tell us about your club or partnership request" data-i18n-placeholder="form_partner_interest"></textarea>
+            <button type="submit" class="btn btn-dark full" data-i18n="form_submit">Send Application</button>
+          </form>
+        </div>
+
+        <div class="contact-bar">
+          <a href="#">Telegram</a>
+          <a href="#">Instagram</a>
+          <a href="mailto:hello@vsimpadel.com">hello@vsimpadel.com</a>
+          <a href="#">Google Maps</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>
+        <strong>VSIM PADEL Academy</strong>
+        <p data-i18n="footer_text">Premium training, camps, certification and Ukrainian padel community across Europe.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#academy">Academy</a>
+        <a href="#camps">Camps</a>
+        <a href="#certification">Certification</a>
+        <a href="#community">Community</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
